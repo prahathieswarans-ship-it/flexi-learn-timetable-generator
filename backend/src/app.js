@@ -8,6 +8,7 @@ import errorHandler from "./middlewares/errorHandler.js";
 
 // Import routes
 import courseRoutes from "./modules/course/course.routes.js";
+import facultyRoutes from "./modules/faculty/faculty.routes.js";
 
 const app = express();
 
@@ -37,6 +38,7 @@ app.get("/api/v1/health", (req, res) => {
 
 // API routes
 app.use("/api/v1/courses", courseRoutes);
+app.use("/api/v1/faculties", facultyRoutes);
 
 // Handle unknown routes
 app.use(notFound);
